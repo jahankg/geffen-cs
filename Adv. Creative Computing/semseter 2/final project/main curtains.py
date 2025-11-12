@@ -208,20 +208,22 @@ while window.running:
             substepleft(current_t)
             substepright(current_t)
             current_t = current_t + dt
-        update_vertices()
+        
+        if ti.ui.CAPSLOCK:
+            update_vertices()
         
     scene.set_camera(camera)
     camera.track_user_inputs(window, movement_speed=0.03, hold_key=ti.ui.LMB)
     scene.point_light(pos=lights[0], color=(1, 1, 1))
     scene.point_light(pos=lights[1], color=(1, 1, 1))
-    scene.particles(radius=0.1,color=(1,1,1),centers=lights)
+    # scene.particles(radius=0.1,color=(1,1,1),centers=lights)
     scene.ambient_light(color=(0.3, 0.3, 0.3))
     scene.mesh(verticesleft, indices=indices, color=(125/255, 29/255, 29/255), two_sided=True)
     scene.mesh(verticesright, indices=indices, color=(125/255, 29/255, 29/255), two_sided=True)
-    scene.mesh(vertices=stage_vertices, indices=stage_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
-    scene.mesh(vertices=back_vertices, indices=back_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
-    scene.mesh(vertices=left_vertices, indices=left_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
-    scene.mesh(vertices=right_vertices, indices=right_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
+    # scene.mesh(vertices=stage_vertices, indices=stage_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
+    # scene.mesh(vertices=back_vertices, indices=back_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
+    # scene.mesh(vertices=left_vertices, indices=left_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
+    # scene.mesh(vertices=right_vertices, indices=right_indices, color=(0.588,0.294,0), show_wireframe=False,two_sided=False)
     canvas.scene(scene)
     window.show()
 # TODO: include self-collision handling
