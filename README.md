@@ -1,7 +1,7 @@
 # Jahan's CS Projects
 
-Projects from my Geffen Academy CS classes (Advanced Creative Computing, Advanced Computer Science,
-Advanced Statistics, Rhetoric). Each project has its own folder. Licensed under MIT (see `LICENSE`).
+Projects from my Geffen Academy CS classes (`Adv-Creative-Computing`, `Adv-Computer-Science`,
+`Adv-Statistics`, `Rhetoric`). Each project has its own folder. Licensed under MIT (see `LICENSE`).
 
 ## Projects
 
@@ -22,9 +22,9 @@ Advanced Statistics, Rhetoric). Each project has its own folder. Licensed under 
 
 ## Notes
 
-- Most graphical projects use `pygame` and `numpy`; install with `pip install pygame numpy`.
-- Some data/media files (a student directory CSV, a music track) are intentionally omitted; see the
-  `DATA_NOTE.md` / `NOTE.md` files in the relevant folders.
+- Install dependencies with `pip install -r requirements.txt` (Python 3.9+).
+- A student directory CSV used in `Adv-Statistics/project-1` is intentionally omitted; see `DATA_NOTE.md` there.
+- Older attempts live in `archive/` folders.
 - Basketball data comes from Sports Reference; please cite them if reusing it.
 
 Found a problem? Please open an issue.

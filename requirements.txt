@@ -1,0 +1,7 @@
+numpy
+pygame
+taichi
+matplotlib
+pandas
+pgmpy
+hmmlearn
