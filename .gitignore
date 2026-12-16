@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+.env
+*.env
+.venv/
+venv/
+.idea/
+.vscode/
